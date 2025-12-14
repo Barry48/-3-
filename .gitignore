@@ -1,10 +1,13 @@
+# Python
 __pycache__/
-*.py[cod]
-*$py.class
-*.so
-.env
-venv/
+*.pyc
 .venv/
-env/
-*.db
-.DS_Store
+venv/
+
+# VS Code / IDE
+.vscode/
+.antigravity/
+
+# Cache
+.cache/
+
