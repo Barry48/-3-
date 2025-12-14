@@ -61,13 +61,17 @@ uvicorn main:app --reload
 
 伺服器啟動後，預設會在 `http://127.0.0.1:8000` 運行。
 
+![啟動畫面](imgs/start.png)
+
 ## API 文件 (Documentation)
 
 啟動伺服器後，您可以訪問以下網址查看自動生成的互動式 API 文件：
 
 *   **Swagger UI**: [http://127.0.0.1:8000/docs](http://127.0.0.1:8000/docs)  
     (推薦使用，可直接在網頁上測試 API)
+    ![Swagger UI](imgs/swagger.png)
 *   **ReDoc**: [http://127.0.0.1:8000/redoc](http://127.0.0.1:8000/redoc)
+    ![ReDoc](imgs/redoc.png)
 
 ## API 端點範例 (API Endpoints)
 
@@ -96,6 +100,10 @@ uvicorn main:app --reload
 
 ### 刪除書籍
 *   **DELETE** `/books/{book_id}`
+
+## 測試截圖 (Test Screenshots)
+
+![Postman 測試](imgs/postman_test.png)
 
 ## 專案結構 structure
 
